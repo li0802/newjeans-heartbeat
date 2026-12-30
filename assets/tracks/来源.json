@@ -1,0 +1,962 @@
+[
+  {
+    "id": "a01t01",
+    "source": "1.NewJeans 1st EP 'New Jeans' (2022)/01. Attention.flac",
+    "candidates": [
+      [
+        105.03,
+        6.17
+      ],
+      [
+        139.95,
+        4.1
+      ],
+      [
+        83.99,
+        3.76
+      ],
+      [
+        120.0,
+        2.77
+      ]
+    ],
+    "peak": 2.18,
+    "pcm": "03f4da52a992ad185b8ca2d5ba40ca1a5bba528dcb5b6e294fbf523f798a372c"
+  },
+  {
+    "id": "a02t01",
+    "source": "2.Ditto (2022)/01. Ditto.flac",
+    "candidates": [
+      [
+        133.99,
+        6.7
+      ],
+      [
+        89.33,
+        5.72
+      ],
+      [
+        107.2,
+        4.72
+      ],
+      [
+        153.11,
+        3.32
+      ]
+    ],
+    "peak": 2.12,
+    "pcm": "360173f0d6dcafa22b9dc42f1deedb2148fda707d4f5a17797f1af88ff8b0a0b"
+  },
+  {
+    "id": "a01t02",
+    "source": "1.NewJeans 1st EP 'New Jeans' (2022)/02. Hype Boy.flac",
+    "candidates": [
+      [
+        100.0,
+        5.87
+      ],
+      [
+        133.33,
+        4.33
+      ],
+      [
+        80.0,
+        3.71
+      ],
+      [
+        159.99,
+        3.5
+      ]
+    ],
+    "peak": 1.67,
+    "pcm": "91f5b5bd665ccb00ad37fa524e4d4a62ad495413bed0f7cdcf66eede9521c99d"
+  },
+  {
+    "id": "a01t03",
+    "source": "1.NewJeans 1st EP 'New Jeans' (2022)/03. Cookie.flac",
+    "candidates": [
+      [
+        78.5,
+        6.13
+      ],
+      [
+        156.99,
+        5.83
+      ],
+      [
+        104.66,
+        5.41
+      ],
+      [
+        125.65,
+        3.65
+      ]
+    ],
+    "peak": 2.17,
+    "pcm": "7cbc5fd7f7be502b38afcd1b6068f1164c956cb2d890f489f45360a9f0981967"
+  },
+  {
+    "id": "a01t04",
+    "source": "1.NewJeans 1st EP 'New Jeans' (2022)/04. Hurt.flac",
+    "candidates": [
+      [
+        90.0,
+        6.08
+      ],
+      [
+        120.0,
+        3.88
+      ],
+      [
+        144.03,
+        2.66
+      ],
+      [
+        102.84,
+        2.53
+      ]
+    ],
+    "peak": 2.53,
+    "pcm": "0dfb1d693223163fcbae2d7eb84f494d3f7e8975734cb618d2a7d73eeafa1fbc"
+  },
+  {
+    "id": "a03t01",
+    "source": "3.NewJeans 'OMG' (2023)/01. OMG.flac",
+    "candidates": [
+      [
+        126.99,
+        5.9
+      ],
+      [
+        84.66,
+        4.93
+      ],
+      [
+        101.59,
+        3.97
+      ],
+      [
+        145.13,
+        3.04
+      ]
+    ],
+    "peak": 1.89,
+    "pcm": "bb520a56629236295228e3b4a42996ba14bf76ffe69c6571bd6a921846824012"
+  },
+  {
+    "id": "a03t02",
+    "source": "3.NewJeans 'OMG' (2023)/02. Ditto.flac",
+    "candidates": [
+      [
+        133.99,
+        6.7
+      ],
+      [
+        89.33,
+        5.72
+      ],
+      [
+        107.2,
+        4.72
+      ],
+      [
+        153.11,
+        3.32
+      ]
+    ],
+    "peak": 2.12,
+    "pcm": "360173f0d6dcafa22b9dc42f1deedb2148fda707d4f5a17797f1af88ff8b0a0b"
+  },
+  {
+    "id": "a04t01",
+    "source": "4.Zero (2023)/01. Zero.flac",
+    "candidates": [
+      [
+        86.02,
+        5.85
+      ],
+      [
+        114.69,
+        4.84
+      ],
+      [
+        137.63,
+        3.64
+      ],
+      [
+        98.29,
+        3.41
+      ]
+    ],
+    "peak": 2.21,
+    "pcm": "888c6caf1c9dcc12d5fe351d95b25652f74f0a1eebf3d53cd13b66c34bf9e9fa"
+  },
+  {
+    "id": "a04t01-remix",
+    "source": "4.Zero (2023)/01. Zero (J.I.D Remix).flac",
+    "candidates": [
+      [
+        86.02,
+        4.71
+      ],
+      [
+        114.69,
+        3.87
+      ],
+      [
+        137.63,
+        2.76
+      ],
+      [
+        98.29,
+        2.52
+      ]
+    ],
+    "peak": 1.8,
+    "pcm": "d3fb89a5997ca2143b114dc7e346f6d9a31b901761e55a36c7fe2022975a87e7"
+  },
+  {
+    "id": "a05t01",
+    "source": "5.Be Who You Are (Real Magic) (2023)/01. Be Who You Are (Real Magic).flac",
+    "candidates": [
+      [
+        144.0,
+        4.07
+      ],
+      [
+        96.0,
+        3.14
+      ],
+      [
+        115.2,
+        2.18
+      ],
+      [
+        82.29,
+        1.99
+      ]
+    ],
+    "peak": 1.6,
+    "pcm": "95754ab69cc79f111a55be4718e1de23c7c80fad3808af8fff9454c3f408b762"
+  },
+  {
+    "id": "a06t01",
+    "source": "6.NewJeans 2nd EP 'Get Up'(2023)/01. New Jeans.flac",
+    "candidates": [
+      [
+        133.99,
+        5.72
+      ],
+      [
+        89.33,
+        4.54
+      ],
+      [
+        107.2,
+        3.47
+      ],
+      [
+        153.11,
+        2.64
+      ]
+    ],
+    "peak": 2.0,
+    "pcm": "210616ba3427b6a3731d50ce57489b90e9a58ee866c5ecb1ee9be3c63882bb2e"
+  },
+  {
+    "id": "a06t02",
+    "source": "6.NewJeans 2nd EP 'Get Up'(2023)/02. Super Shy.flac",
+    "candidates": [
+      [
+        150.0,
+        5.79
+      ],
+      [
+        100.0,
+        4.71
+      ],
+      [
+        120.0,
+        3.74
+      ],
+      [
+        85.71,
+        3.37
+      ]
+    ],
+    "peak": 2.26,
+    "pcm": "735589089f7feb1613d689849ab3da53da8040a1f2c81547927b95f9708f5ef8"
+  },
+  {
+    "id": "a06t03",
+    "source": "6.NewJeans 2nd EP 'Get Up'(2023)/03. ETA.flac",
+    "candidates": [
+      [
+        135.02,
+        6.52
+      ],
+      [
+        90.0,
+        5.49
+      ],
+      [
+        107.99,
+        4.15
+      ],
+      [
+        154.34,
+        2.74
+      ]
+    ],
+    "peak": 2.2,
+    "pcm": "78b96f61365f492d97bd14dfe03a7b27ee862f703cb5f1b2894e9c114481b6cb"
+  },
+  {
+    "id": "a06t04",
+    "source": "6.NewJeans 2nd EP 'Get Up'(2023)/04. Cool With You.flac",
+    "candidates": [
+      [
+        135.02,
+        6.41
+      ],
+      [
+        90.0,
+        5.45
+      ],
+      [
+        107.99,
+        4.26
+      ],
+      [
+        154.34,
+        3.56
+      ]
+    ],
+    "peak": 1.96,
+    "pcm": "bcbbfba5b17a93d0217f50bc88a664c94603b15c4b7bb5173297e33bc78e3a02"
+  },
+  {
+    "id": "a06t05",
+    "source": "6.NewJeans 2nd EP 'Get Up'(2023)/05. Get Up.flac",
+    "candidates": [
+      [
+        120.0,
+        3.4
+      ],
+      [
+        90.0,
+        2.26
+      ],
+      [
+        80.0,
+        1.83
+      ],
+      [
+        144.0,
+        1.59
+      ]
+    ],
+    "peak": 2.07,
+    "pcm": "538b3fe9923d89f7f8692f85fd1eecdc98d5b51e76c9e24f819a1906bbb3d2f6"
+  },
+  {
+    "id": "a06t06",
+    "source": "6.NewJeans 2nd EP 'Get Up'(2023)/06. ASAP.flac",
+    "candidates": [
+      [
+        129.99,
+        4.97
+      ],
+      [
+        86.65,
+        3.99
+      ],
+      [
+        104.01,
+        2.93
+      ],
+      [
+        148.6,
+        1.88
+      ]
+    ],
+    "peak": 2.06,
+    "pcm": "465aea2c7e7f76b36f42331e12ca830f991aeedfadcaaf1cb5eebfd459062b10"
+  },
+  {
+    "id": "a07t01",
+    "source": "7.A Time Called You (Music from The Netflix Series) (2023)/01. Beautiful Restriction.flac",
+    "candidates": [
+      [
+        125.0,
+        6.15
+      ],
+      [
+        83.33,
+        5.3
+      ],
+      [
+        100.0,
+        4.04
+      ],
+      [
+        142.86,
+        3.03
+      ]
+    ],
+    "peak": 1.93,
+    "pcm": "3f6a1c6b64cd6b1fa5d11e9d41ac996b119e5285f165672195c675c35b2c2a29"
+  },
+  {
+    "id": "a08t01",
+    "source": "8.GODS (2023)/01. GODS.flac",
+    "candidates": [
+      [
+        146.01,
+        4.92
+      ],
+      [
+        97.36,
+        4.06
+      ],
+      [
+        116.79,
+        3.41
+      ],
+      [
+        148.01,
+        3.13
+      ]
+    ],
+    "peak": 1.6,
+    "pcm": "8f8650e54468bdf55c4809d9201e20a31006dea4a2e281c92ef21dd204d05f98"
+  },
+  {
+    "id": "a09t01",
+    "source": "9.NewJeans X MY DEMON (2023)/01. Our Night is more beautiful than your Day.flac",
+    "candidates": [
+      [
+        105.03,
+        4.54
+      ],
+      [
+        140.04,
+        3.61
+      ],
+      [
+        83.99,
+        3.0
+      ],
+      [
+        120.0,
+        2.58
+      ]
+    ],
+    "peak": 1.84,
+    "pcm": "b30808be22cb051983313d1a79d32b978890e498f3e5eedc0d224b51b1d840fc"
+  },
+  {
+    "id": "a09t02",
+    "source": "9.NewJeans X MY DEMON (2023)/02. Our Night is more beautiful than your Day (Inst.).flac",
+    "candidates": [
+      [
+        105.03,
+        6.18
+      ],
+      [
+        140.04,
+        5.05
+      ],
+      [
+        83.99,
+        4.49
+      ],
+      [
+        120.0,
+        3.67
+      ]
+    ],
+    "peak": 2.38,
+    "pcm": "3981f9aac94a085fcf3697631aefefb30245e183c472291f61fb8a7f827bf560"
+  },
+  {
+    "id": "a10t01",
+    "source": "10.NJWMX (2023)/01. Ditto (250 Remix).flac",
+    "candidates": [
+      [
+        133.99,
+        5.18
+      ],
+      [
+        89.34,
+        4.32
+      ],
+      [
+        107.2,
+        3.38
+      ],
+      [
+        153.11,
+        2.43
+      ]
+    ],
+    "peak": 1.81,
+    "pcm": "40c4dd646fe0720a37bb680f3f68d046b71b14b716ab377a8f574a69b22230b1"
+  },
+  {
+    "id": "a10t02",
+    "source": "10.NJWMX (2023)/02. OMG (FRNK Remix).flac",
+    "candidates": [
+      [
+        129.03,
+        6.14
+      ],
+      [
+        86.02,
+        5.08
+      ],
+      [
+        103.22,
+        3.85
+      ],
+      [
+        147.46,
+        2.7
+      ]
+    ],
+    "peak": 2.09,
+    "pcm": "7cc7672d291ed08e8f34d869348316246a0c3c40c2258c1846dfd5153246b64b"
+  },
+  {
+    "id": "a10t03",
+    "source": "10.NJWMX (2023)/03. Attention (250 Remix).flac",
+    "candidates": [
+      [
+        105.03,
+        5.68
+      ],
+      [
+        139.95,
+        3.71
+      ],
+      [
+        83.99,
+        3.29
+      ],
+      [
+        157.55,
+        2.63
+      ]
+    ],
+    "peak": 1.89,
+    "pcm": "288dc4832329a1e93fe23d2d37ba9245e736069886936638450fa978936ef1ff"
+  },
+  {
+    "id": "a10t04",
+    "source": "10.NJWMX (2023)/04. Hype Boy (250 Remix).flac",
+    "candidates": [
+      [
+        86.02,
+        5.78
+      ],
+      [
+        114.69,
+        3.34
+      ],
+      [
+        129.03,
+        2.57
+      ],
+      [
+        137.54,
+        2.18
+      ]
+    ],
+    "peak": 2.55,
+    "pcm": "b8e1d4f37877f064c959869ce450930742e6472d309972787f54f4b2f1032631"
+  },
+  {
+    "id": "a10t05",
+    "source": "10.NJWMX (2023)/05. Cookie (FRNK Remix).flac",
+    "candidates": [
+      [
+        80.0,
+        5.69
+      ],
+      [
+        159.99,
+        5.12
+      ],
+      [
+        106.67,
+        3.62
+      ],
+      [
+        128.0,
+        2.45
+      ]
+    ],
+    "peak": 2.55,
+    "pcm": "6d7fcbac9ffdfe48d50124cfee01f3213c653e849fae91ceda7fcc1f4717fcff"
+  },
+  {
+    "id": "a10t06",
+    "source": "10.NJWMX (2023)/06. Hurt (250 Remix).flac",
+    "candidates": [
+      [
+        90.0,
+        8.21
+      ],
+      [
+        120.0,
+        5.03
+      ],
+      [
+        144.03,
+        2.97
+      ],
+      [
+        102.84,
+        2.85
+      ]
+    ],
+    "peak": 3.41,
+    "pcm": "1bf08aaf0618ffb1ff8a8625ba4f2c92d3f0eadde1289dcb115391b2b9d82617"
+  },
+  {
+    "id": "a10t07",
+    "source": "10.NJWMX (2023)/07. Ditto (250 Remix) (Instrumental).flac",
+    "candidates": [
+      [
+        133.99,
+        6.28
+      ],
+      [
+        89.34,
+        5.28
+      ],
+      [
+        107.2,
+        4.13
+      ],
+      [
+        153.11,
+        2.84
+      ]
+    ],
+    "peak": 2.33,
+    "pcm": "39534efcdb63685a924328719b009f8a9df5e2ed0ea7c46c7c19cb6444da0a2d"
+  },
+  {
+    "id": "a10t08",
+    "source": "10.NJWMX (2023)/08. OMG (FRNK Remix) (Instrumental).flac",
+    "candidates": [
+      [
+        129.03,
+        7.18
+      ],
+      [
+        86.02,
+        5.97
+      ],
+      [
+        103.22,
+        4.46
+      ],
+      [
+        147.46,
+        3.04
+      ]
+    ],
+    "peak": 2.62,
+    "pcm": "f148962938d3768df2493cae9bf5e536fea0374c0dd2d76bba97c8f7c723792a"
+  },
+  {
+    "id": "a10t09",
+    "source": "10.NJWMX (2023)/09. Attention (250 Remix) (Instrumental).flac",
+    "candidates": [
+      [
+        105.03,
+        6.6
+      ],
+      [
+        139.95,
+        4.13
+      ],
+      [
+        83.99,
+        3.77
+      ],
+      [
+        157.55,
+        2.78
+      ]
+    ],
+    "peak": 2.32,
+    "pcm": "dc07f9648ab57a1eb1ef4009453195f667b17fc378a5d430c5f094a7be823134"
+  },
+  {
+    "id": "a10t10",
+    "source": "10.NJWMX (2023)/10. Hype Boy (250 Remix) (Instrumental).flac",
+    "candidates": [
+      [
+        86.02,
+        6.69
+      ],
+      [
+        114.69,
+        3.57
+      ],
+      [
+        129.03,
+        2.52
+      ],
+      [
+        137.54,
+        2.07
+      ]
+    ],
+    "peak": 3.27,
+    "pcm": "7c01455220c922973e16ea914486f4c6db0146ac42c98d9e0ea353ba4c4216ec"
+  },
+  {
+    "id": "a10t11",
+    "source": "10.NJWMX (2023)/11. Cookie (FRNK Remix) (Instrumental).flac",
+    "candidates": [
+      [
+        80.0,
+        7.01
+      ],
+      [
+        159.99,
+        6.13
+      ],
+      [
+        106.67,
+        4.0
+      ],
+      [
+        157.98,
+        2.58
+      ]
+    ],
+    "peak": 3.24,
+    "pcm": "0317ac7a298c2490a82c8bdeffe963610314ec3c12d2a09273df537e249dd3ee"
+  },
+  {
+    "id": "a10t12",
+    "source": "10.NJWMX (2023)/12. Hurt (250 Remix) (Instrumental).flac",
+    "candidates": [
+      [
+        90.0,
+        8.75
+      ],
+      [
+        120.0,
+        5.32
+      ],
+      [
+        144.03,
+        3.07
+      ],
+      [
+        80.0,
+        2.93
+      ]
+    ],
+    "peak": 4.1,
+    "pcm": "ab52accc4fa7c8ffe9281096bd5b772f040c95f81400f34102bbccb2489cc710"
+  },
+  {
+    "id": "a11t01",
+    "source": "11.How Sweet (2024)/01. How Sweet.flac",
+    "candidates": [
+      [
+        125.0,
+        5.5
+      ],
+      [
+        83.33,
+        4.38
+      ],
+      [
+        100.0,
+        3.35
+      ],
+      [
+        142.86,
+        2.17
+      ]
+    ],
+    "peak": 1.79,
+    "pcm": "f3f8def97d4064dfbb525c239ab5607fc14a52622b60152051c56b1a86975196"
+  },
+  {
+    "id": "a11t02",
+    "source": "11.How Sweet (2024)/02. Bubble Gum.flac",
+    "candidates": [
+      [
+        105.03,
+        6.1
+      ],
+      [
+        139.95,
+        4.63
+      ],
+      [
+        83.99,
+        4.22
+      ],
+      [
+        120.0,
+        3.37
+      ]
+    ],
+    "peak": 2.17,
+    "pcm": "093b56b614f185bcf1616ff025cf0da3724f86d1e91ced916620cc87f77ce39c"
+  },
+  {
+    "id": "a11t03",
+    "source": "11.How Sweet (2024)/03. How Sweet (Instrumental).flac",
+    "candidates": [
+      [
+        125.0,
+        6.16
+      ],
+      [
+        83.33,
+        4.96
+      ],
+      [
+        100.0,
+        3.9
+      ],
+      [
+        142.86,
+        2.43
+      ]
+    ],
+    "peak": 2.13,
+    "pcm": "acc4db071e8c3f5c65b9d1c61ff27ca1f4f654d9fd408bdf2bd49f529f1b6f9c"
+  },
+  {
+    "id": "a11t04",
+    "source": "11.How Sweet (2024)/04. Bubble Gum (Instrumental).flac",
+    "candidates": [
+      [
+        105.03,
+        6.25
+      ],
+      [
+        139.95,
+        4.42
+      ],
+      [
+        83.99,
+        4.06
+      ],
+      [
+        120.0,
+        2.95
+      ]
+    ],
+    "peak": 2.6,
+    "pcm": "3ef9eb562a58c3f1b263916262d5efeec0037030b8beb3d67f935aee6a488281"
+  },
+  {
+    "id": "a12t01",
+    "source": "12.Supernatural (2024)/01. Supernatural.flac",
+    "candidates": [
+      [
+        109.01,
+        5.24
+      ],
+      [
+        145.34,
+        2.85
+      ],
+      [
+        81.77,
+        2.65
+      ],
+      [
+        87.2,
+        2.6
+      ]
+    ],
+    "peak": 1.86,
+    "pcm": "8e6d911c0e0738186adb47d2b237e4e411a2f1e61abf4c4d30441956f6b731e3"
+  },
+  {
+    "id": "a12t02",
+    "source": "12.Supernatural (2024)/02. Right Now.flac",
+    "candidates": [
+      [
+        86.02,
+        6.71
+      ],
+      [
+        114.65,
+        5.75
+      ],
+      [
+        137.54,
+        4.23
+      ],
+      [
+        98.29,
+        4.13
+      ]
+    ],
+    "peak": 2.12,
+    "pcm": "4f7ba13a1cb36d0fa44c7ad0a9f07126f2204fe5c1ef893b0006f67b3bc78705"
+  },
+  {
+    "id": "a12t03",
+    "source": "12.Supernatural (2024)/03. Supernatural (Instrumental).flac",
+    "candidates": [
+      [
+        109.01,
+        5.65
+      ],
+      [
+        145.34,
+        2.96
+      ],
+      [
+        87.19,
+        2.75
+      ],
+      [
+        81.77,
+        2.74
+      ]
+    ],
+    "peak": 2.06,
+    "pcm": "5782975d1a1c09f76ecab432aa3039179f75074d85ead3fba8c7b53ce156e474"
+  },
+  {
+    "id": "a12t04",
+    "source": "12.Supernatural (2024)/04. Right Now (Instrumental).flac",
+    "candidates": [
+      [
+        86.02,
+        7.65
+      ],
+      [
+        114.65,
+        6.29
+      ],
+      [
+        137.63,
+        4.32
+      ],
+      [
+        98.29,
+        4.3
+      ]
+    ],
+    "peak": 2.77,
+    "pcm": "b40e6f27ec68f48f0c84c7c43d435cec262858803273c86cfc5c6ffe092aff2e"
+  }
+]

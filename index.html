@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#66b7ff">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="心跳节拍">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="assets/roles/hop-icon.png">
+  <script>
+    if(location.protocol==='http:'||location.protocol==='https:'){
+      const m=document.createElement('link');
+      m.rel='manifest';m.href='app.webmanifest';document.head.appendChild(m);
+    }
+  </script>
+  <meta name="color-scheme" content="light">
+  <title>NewJeans · 心跳节拍</title>
+  <link rel="icon" href="assets/roles/hop-icon.png">
+  <link rel="preload" href="assets/art/hero.png" as="image">
+  <link rel="preload" href="assets/art/logo.png" as="image">
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body>
+  <div class="surround" aria-hidden="true"></div>
+  <main id="player" aria-label="NewJeans 心跳节拍">
+    <div id="screen"></div>
+    <div id="layer"></div>
+    <div id="status" role="status"></div>
+  </main>
+  <script src="tracks.js"></script>
+  <script src="library.js"></script>
+  <script src="tools/fitting/BunnyMesh.min.js"></script>
+  <script src="assets/models/bonnie-model.js"></script>
+  <script src="character.js"></script>
+  <script src="showroom.js"></script>
+  <script src="screen-mode.js"></script>
+  <script src="pulse-data.js"></script>
+  <script src="assets/heart-pop.js"></script>
+  <script src="assets/ui-tap.js"></script>
+  <script src="feedback.js"></script>
+  <script src="stage.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

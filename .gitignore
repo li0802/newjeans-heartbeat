@@ -1,0 +1,22 @@
+# 由 tools/build.py 生成，可从仓库里的源码和资源重建
+/心跳节拍-单文件试玩.html
+/心跳节拍-iOS全屏版.html
+
+# 手机扫码的本机入口标识与本地环境
+.phone-link
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+
+# 本地测试和系统文件
+/movie-work-*/
+/dist/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

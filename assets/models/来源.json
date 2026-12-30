@@ -1,0 +1,48 @@
+{
+  "character": "邦尼子",
+  "source": "心跳小兔.blend",
+  "sourceSHA256": "e9b2d7f614ffde3a90f853570a1c6ef4943cc31b99855de240ca41b483f39a23",
+  "blender": "5.3.1",
+  "meshes": 4,
+  "bones": 27,
+  "morphTargets": 14,
+  "triangles": 11880,
+  "framesPerSecond": 30,
+  "seconds": 8,
+  "markers": [
+    {
+      "frame": 1,
+      "label": "待机 · 歪头"
+    },
+    {
+      "frame": 121,
+      "label": "蹦蹦招手 · 预备"
+    },
+    {
+      "frame": 140,
+      "label": "下蹲"
+    },
+    {
+      "frame": 152,
+      "label": "跃起"
+    },
+    {
+      "frame": 158,
+      "label": "落地"
+    },
+    {
+      "frame": 175,
+      "label": "第一次招手"
+    },
+    {
+      "frame": 191,
+      "label": "眨眼招手"
+    },
+    {
+      "frame": 219,
+      "label": "轻轻点头"
+    }
+  ],
+  "glb": "邦尼子.glb",
+  "glbSHA256": "8080400121f5f113d3fa45d184097b3e0137101bcd551b52708c5f1f5edb9c5b"
+}

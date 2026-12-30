@@ -1,0 +1,18 @@
+* text=auto
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+*.gif binary
+*.mp3 binary
+*.mp4 binary
+*.wav binary
+*.ttf binary
+*.glb binary
+
+# 保留内嵌模型和音效的字节内容，避免在代码审阅中展开大段编码数据
+assets/models/*.js binary linguist-generated=true
+assets/heart-pop.js binary linguist-generated=true
+assets/ui-tap.js binary linguist-generated=true
+UI/角色试摆.html binary linguist-generated=true
+tools/fitting/BunnyMesh.min.js -diff linguist-generated=true
+pulse-data.js -diff linguist-generated=true

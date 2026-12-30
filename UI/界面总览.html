@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#cdeaff">
+  <title>心跳节拍 · 界面图集</title>
+  <link rel="icon" href="../assets/roles/hop-icon.png">
+  <style>
+    @font-face{font-family:Hop;src:url("../assets/fonts/HopUI.ttf") format("truetype");font-weight:100 900;font-display:swap}
+    *{box-sizing:border-box;margin:0;padding:0}
+    :root{--ink:#1f254f;--fade:#515e89;--paper:#fff9fc;--edge:2px solid var(--ink);color:var(--ink);
+      font:700 16px/1.45 Hop,"Microsoft YaHei","PingFang SC",sans-serif;color-scheme:light}
+    html{background:#eef4ff}
+    body{min-height:100vh;background:
+      radial-gradient(circle, #fff9 1px, transparent 1.5px) 0 0/16px 16px,
+      radial-gradient(50% 370px at 78% -1%,#ffeefe 0,transparent 95%),
+      linear-gradient(170deg,#aadcff 0,#e8f1ff 38%,#f6eaff 64%,#ffdcef);
+      background-attachment:fixed}
+    button,a{border:0;font:inherit;cursor:pointer;background:transparent;color:inherit;text-decoration:none;touch-action:manipulation}
+    button:focus-visible,a:focus-visible{outline:3px solid #244deb;outline-offset:5px}
+    button:active,a:active{scale:.985}
+    img{display:block;max-width:100%}
+    main{width:min(93%,1560px);margin:auto;padding:34px 0 max(40px,env(safe-area-inset-bottom))}
+    header,.brand,.ribbon,nav,.tag,.viewer-tools,.open-app{display:flex;align-items:center}
+    header{justify-content:space-between;gap:14px;padding:0 2px}
+    .brand{gap:24px}
+    .logo{width:clamp(185px,17vw,260px);rotate:-6deg;filter:drop-shadow(0 3px 0 #32376485) drop-shadow(0 6px 5px #5569ac32)}
+    .title{border-left:2px solid #44538c54;padding-left:22px}
+    .title h1{font-weight:930;font-size:clamp(24px,2.3vw,39px);line-height:1.14;letter-spacing:1.6px;text-shadow:0 2px white}
+    .title p{padding-top:7px;font-size:14px;color:var(--fade);letter-spacing:1px}
+    #size{font:inherit;border:1px solid #596990aa;border-radius:10px;background:#fffc;color:var(--ink);padding:2px 5px;cursor:pointer}
+    .dest{display:flex;align-items:center;gap:12px;flex-shrink:0;white-space:nowrap}
+    .dest .fit{background:linear-gradient(white,#fff1fa 46%,#ffcaed);box-shadow:inset 0 -3px #efabd3,0 3px var(--ink)}
+    .open-app{gap:10px;border:var(--edge);background:linear-gradient(white,#ebff98 23%,#baff56 85%);font-size:17px;font-weight:900;height:48px;box-shadow:inset 0 -3px #8fd353,0 3px var(--ink);padding:0 24px;border-radius:30px}
+    .open-app svg{width:16px;height:16px}
+    .ribbon{display:none;position:relative;gap:19px;justify-content:center;padding-right:7px}
+    .ribbon>b{font:900 15px Arial,sans-serif;letter-spacing:3px;color:#515880}
+    .gem{display:block;width:52px;aspect-ratio:1;background:url("../assets/art/charms.png") 0 0/300% 300%;filter:drop-shadow(0 3px 0 #fff)}
+    .ribbon .gem:first-child{rotate:-15deg}
+    .ribbon .gem:last-child{background-position:50% 0;rotate:12deg}
+    nav{position:sticky;top:0;z-index:2;gap:9px;margin:21px -10px 17px;padding:14px 10px;overflow:auto;scrollbar-width:none;border-radius:28px}
+    nav.stuck{background:#e7f1ffda;backdrop-filter:blur(14px);box-shadow:0 3px 9px #50599818}
+    nav::-webkit-scrollbar{display:none}
+    nav button{white-space:nowrap;flex-shrink:0;padding:8px 18px 9px;border:1.7px solid #30365c;border-radius:24px;box-shadow:0 2px #30365c;background:#fffc;font-size:15px}
+    nav button[aria-pressed="true"]{background:var(--ink);color:#fff}
+    nav button span{margin-left:6px;opacity:.78;font-size:.85em}
+    nav a{white-space:nowrap;margin-left:auto;display:flex;align-items:center;gap:7px;padding:9px 6px;font-size:14px}
+    nav svg{width:19px;height:19px}
+    .grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:34px clamp(15px,2vw,30px)}
+    .tile{isolation:isolate;display:block;width:100%;min-width:0}
+    .tile img{background:var(--paper);width:100%;aspect-ratio:390/844;object-fit:cover;border-radius:clamp(13px,1.52vw,24px);
+      box-shadow:0 0 0 3px #fff,0 0 0 4.6px var(--ink),0 5px 0 3px var(--ink),0 14px 20px 3px #24264e1a;
+      transition:translate .18s,box-shadow .18s}
+    .tag{gap:9px;margin-top:18px;justify-content:center;font-size:clamp(14px,1.18vw,20px);font-weight:890}
+    .tag b{font:900 13px/1.2 Arial,sans-serif;padding:3px 8px;border-radius:15px;background:var(--ink);color:white;letter-spacing:.45px}
+    @media (hover:hover) and (prefers-reduced-motion:no-preference){
+      .tile:hover img{translate:0 -5px;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--ink),0 6px 0 3px var(--ink),0 14px 19px #24264e38}
+      .open-app:hover{filter:brightness(1.04)}
+      nav button:hover{border-color:#4161df}
+    }
+    @media(max-width:1120px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}nav{gap:7px}nav button{font-size:14px;padding:7px 12px}}
+    @media(max-width:870px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 24px}.title p{letter-spacing:0;font-size:12px}.brand{gap:16px}.title{padding-left:15px}.open-app{height:42px;padding:0 16px;font-size:15px}}
+    @media(min-width:686px) and (max-width:870px){
+      .logo{width:150px}.dest{gap:8px}.open-app{font-size:14px;padding:0 12px}
+      .title p{display:flex;flex-wrap:wrap;align-items:center;row-gap:5px}
+    }
+    @media(max-width:685px){
+      main{width:91%;padding-top:23px}
+      .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:27px 21px}
+      .logo{width:145px}
+      .brand{flex-direction:column;align-items:flex-start;gap:14px}
+      .title{padding:0;border:0}
+      .title h1{font-size:23px}.title p{font-size:12px;padding-top:4px}
+      .open-app{position:absolute;top:31px;right:4.5%;height:37px;font-size:14px;gap:6px}
+      .dest{position:absolute;right:4.5%;top:29px;gap:7px}
+      .dest .open-app{position:static;padding:0 12px;font-size:13px}
+      .fit svg{display:none}
+      nav{margin:8px -4.5vw 11px;padding:12px 4.5vw;gap:8px;border-radius:0}
+      nav button{font-size:13px;padding:7px 12px}
+      .tag{font-size:13px;gap:6px}.tag b{font-size:11px;padding:2px 6px}
+    }
+    @media(max-width:388px){
+      .logo{width:121px}
+      .dest{top:26px}
+      .dest .open-app{font-size:12px;height:34px;padding:0 9px;gap:4px}
+      .open-app svg{width:12px;height:12px}
+    }
+    dialog{position:fixed;inset:0;margin:auto;width:100%;height:100%;max-width:none;max-height:none;background:transparent;border:0;color:white;padding:14px;overflow:hidden}
+    dialog::backdrop{background:#0b1033e8;backdrop-filter:blur(10px)}
+    .viewer{display:grid;justify-items:center;align-content:center;gap:clamp(12px,2vh,22px);width:100%;height:100%}
+    #view{display:block;height:min(77vh,calc((100vw - 36px)*844/390));height:min(77dvh,calc((100vw - 36px)*844/390));aspect-ratio:390/844;object-fit:contain;border-radius:14px;box-shadow:0 0 0 3px white,0 10px 50px #0a0d2077;touch-action:pan-y}
+    .viewer h2{font-size:18px;letter-spacing:.6px;text-align:center}
+    .short .tile img,.short #view{aspect-ratio:9/16}
+    .short #view{height:min(77vh,calc((100vw - 36px)*16/9));height:min(77dvh,calc((100vw - 36px)*16/9))}
+    .viewer-tools{gap:12px}
+    .viewer-tools a,.viewer-tools button{height:42px;display:grid;place-items:center;background:#ffffff13;border:1.5px solid #fff8;min-width:42px;border-radius:30px;padding:0 10px}
+    .viewer-tools svg{width:22px;height:22px}
+    .viewer-tools a{padding:0 22px;background:#e5ff89;color:var(--ink);font-size:15px}
+    @media(max-height:610px){#view{height:66dvh}.viewer{gap:9px}.viewer h2{font-size:14px}.viewer-tools button,.viewer-tools a{height:35px}}
+    body:has(dialog[open]){overflow:hidden}
+    body.board{min-height:0;background-attachment:scroll}
+    .board main{padding:34px 0 35px;max-width:none;width:94%}
+    .board header{margin:0 auto 38px}
+    .board .ribbon{display:flex}
+    .board .dest,.board nav{display:none}
+    .board .tag{margin-top:22px;font-size:21px}
+    .board .tag b{font-size:15px}
+    .board .grid{gap:38px 31px}
+    .board .tile{pointer-events:none}
+    .board .tile img{border-radius:22px}
+    .cast .grid,.all .grid,.mobile .grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+    .cast .ribbon>img{width:102px;rotate:8deg;filter:drop-shadow(0 4px 6px #5e547a4d)}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <img class="logo" src="../assets/art/logo.png" alt="NewJeans">
+        <div class="title"><h1>心跳节拍</h1><p id="description">36 个界面　·　<select id="size" aria-label="设计稿尺寸"><option value="tall">1170 × 2532　长屏</option><option value="short">1080 × 1920　9∶16</option></select></p></div>
+      </div>
+      <div class="dest">
+        <a class="open-app fit" href="角色试摆.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 22 7.5V17L12 22.5 2 17V7.5zM2 7.5 12 13l10-5.5M12 13v9"/></svg>角色试摆</a>
+        <a class="open-app" href="../index.html"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1.8a1 1 0 0 1 1.5-.9l10.2 6.2a1 1 0 0 1 0 1.8L4.5 15.1a1 1 0 0 1-1.5-.9Z"/></svg>进入试玩</a>
+      </div>
+      <div class="ribbon" aria-hidden="true"><i class="gem"></i><b>RHYTHM GAME</b><i class="gem"></i></div>
+    </header>
+    <nav aria-label="筛选界面"></nav>
+    <section class="grid" aria-label="界面预览"></section>
+  </main>
+  <dialog aria-labelledby="heading">
+    <div class="viewer">
+      <h2 id="heading"></h2>
+      <img id="view" alt="">
+      <div class="viewer-tools">
+        <button type="button" id="prev" aria-label="上一张"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none"><path d="m15 5-7 7 7 7"/></svg></button>
+        <a id="download" target="_blank" rel="noopener">打开原图</a>
+        <button type="button" id="next" aria-label="下一张"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none"><path d="m9 5 7 7-7 7"/></svg></button>
+        <button type="button" id="close" aria-label="关闭"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+  <script>
+    const pages=[{"n": 1, "name": "首页", "group": "选曲与角色", "file": "设计稿/01-首页.png", "thumb": "设计稿/缩略图/01.jpg", "shortFile": "设计稿/1080x1920/01-首页.png", "shortThumb": "设计稿/1080x1920/缩略图/01.jpg"}, {"n": 2, "name": "选择曲目", "group": "选曲与角色", "file": "设计稿/02-选择曲目.png", "thumb": "设计稿/缩略图/02.jpg", "shortFile": "设计稿/1080x1920/02-选择曲目.png", "shortThumb": "设计稿/1080x1920/缩略图/02.jpg"}, {"n": 3, "name": "雪夜选曲", "group": "选曲与角色", "file": "设计稿/03-雪夜选曲.png", "thumb": "设计稿/缩略图/03.jpg", "shortFile": "设计稿/1080x1920/03-雪夜选曲.png", "shortThumb": "设计稿/1080x1920/缩略图/03.jpg"}, {"n": 4, "name": "选择角色", "group": "选曲与角色", "file": "设计稿/04-选择角色.png", "thumb": "设计稿/缩略图/04.jpg", "shortFile": "设计稿/1080x1920/04-选择角色.png", "shortThumb": "设计稿/1080x1920/缩略图/04.jpg"}, {"n": 5, "name": "角色图鉴", "group": "选曲与角色", "file": "设计稿/05-角色图鉴.png", "thumb": "设计稿/缩略图/05.jpg", "shortFile": "设计稿/1080x1920/05-角色图鉴.png", "shortThumb": "设计稿/1080x1920/缩略图/05.jpg"}, {"n": 6, "name": "晴空转场", "group": "舞台", "file": "设计稿/06-晴空转场.png", "thumb": "设计稿/缩略图/06.jpg", "shortFile": "设计稿/1080x1920/06-晴空转场.png", "shortThumb": "设计稿/1080x1920/缩略图/06.jpg"}, {"n": 7, "name": "雪夜转场", "group": "舞台", "file": "设计稿/07-雪夜转场.png", "thumb": "设计稿/缩略图/07.jpg", "shortFile": "设计稿/1080x1920/07-雪夜转场.png", "shortThumb": "设计稿/1080x1920/缩略图/07.jpg"}, {"n": 8, "name": "倒计时", "group": "舞台", "file": "设计稿/08-倒计时.png", "thumb": "设计稿/缩略图/08.jpg", "shortFile": "设计稿/1080x1920/08-倒计时.png", "shortThumb": "设计稿/1080x1920/缩略图/08.jpg"}, {"n": 9, "name": "晴空舞台", "group": "舞台", "file": "设计稿/09-晴空舞台.png", "thumb": "设计稿/缩略图/09.jpg", "shortFile": "设计稿/1080x1920/09-晴空舞台.png", "shortThumb": "设计稿/1080x1920/缩略图/09.jpg"}, {"n": 10, "name": "雪夜走廊", "group": "舞台", "file": "设计稿/10-雪夜走廊.png", "thumb": "设计稿/缩略图/10.jpg", "shortFile": "设计稿/1080x1920/10-雪夜走廊.png", "shortThumb": "设计稿/1080x1920/缩略图/10.jpg"}, {"n": 11, "name": "暂停", "group": "成绩与设置", "file": "设计稿/11-暂停.png", "thumb": "设计稿/缩略图/11.jpg", "shortFile": "设计稿/1080x1920/11-暂停.png", "shortThumb": "设计稿/1080x1920/缩略图/11.jpg"}, {"n": 12, "name": "演奏完成", "group": "成绩与设置", "file": "设计稿/12-演奏完成.png", "thumb": "设计稿/缩略图/12.jpg", "shortFile": "设计稿/1080x1920/12-演奏完成.png", "shortThumb": "设计稿/1080x1920/缩略图/12.jpg"}, {"n": 13, "name": "再接再厉", "group": "成绩与设置", "file": "设计稿/13-再接再厉.png", "thumb": "设计稿/缩略图/13.jpg", "shortFile": "设计稿/1080x1920/13-再接再厉.png", "shortThumb": "设计稿/1080x1920/缩略图/13.jpg"}, {"n": 14, "name": "成绩册", "group": "成绩与设置", "file": "设计稿/14-成绩册.png", "thumb": "设计稿/缩略图/14.jpg", "shortFile": "设计稿/1080x1920/14-成绩册.png", "shortThumb": "设计稿/1080x1920/缩略图/14.jpg"}, {"n": 15, "name": "设置", "group": "成绩与设置", "file": "设计稿/15-设置.png", "thumb": "设计稿/缩略图/15.jpg", "shortFile": "设计稿/1080x1920/15-设置.png", "shortThumb": "设计稿/1080x1920/缩略图/15.jpg"}, {"n": 16, "name": "自动起跳", "group": "玩法教学", "file": "设计稿/16-自动起跳.png", "thumb": "设计稿/缩略图/16.jpg", "shortFile": "设计稿/1080x1920/16-自动起跳.png", "shortThumb": "设计稿/1080x1920/缩略图/16.jpg"}, {"n": 17, "name": "落点提示", "group": "玩法教学", "file": "设计稿/17-落点提示.png", "thumb": "设计稿/缩略图/17.jpg", "shortFile": "设计稿/1080x1920/17-落点提示.png", "shortThumb": "设计稿/1080x1920/缩略图/17.jpg"}, {"n": 18, "name": "命中判定", "group": "玩法教学", "file": "设计稿/18-命中判定.png", "thumb": "设计稿/缩略图/18.jpg", "shortFile": "设计稿/1080x1920/18-命中判定.png", "shortThumb": "设计稿/1080x1920/缩略图/18.jpg"}, {"n": 19, "name": "邦尼子正面", "group": "角色造型", "file": "设计稿/19-邦尼子正面.png", "thumb": "设计稿/缩略图/19.jpg", "shortFile": "设计稿/1080x1920/19-邦尼子正面.png", "shortThumb": "设计稿/1080x1920/缩略图/19.jpg"}, {"n": 20, "name": "邦尼子背面", "group": "角色造型", "file": "设计稿/20-邦尼子背面.png", "thumb": "设计稿/缩略图/20.jpg", "shortFile": "设计稿/1080x1920/20-邦尼子背面.png", "shortThumb": "设计稿/1080x1920/缩略图/20.jpg"}, {"n": 21, "name": "Haerin 3D", "group": "角色造型", "file": "设计稿/21-Haerin-3D.png", "thumb": "设计稿/缩略图/21.jpg", "shortFile": "设计稿/1080x1920/21-Haerin-3D.png", "shortThumb": "设计稿/1080x1920/缩略图/21.jpg"}, {"n": 22, "name": "Haerin 像素", "group": "角色造型", "file": "设计稿/22-Haerin-像素.png", "thumb": "设计稿/缩略图/22.jpg", "shortFile": "设计稿/1080x1920/22-Haerin-像素.png", "shortThumb": "设计稿/1080x1920/缩略图/22.jpg"}, {"n": 23, "name": "Minji 3D", "group": "角色造型", "file": "设计稿/23-Minji-3D.png", "thumb": "设计稿/缩略图/23.jpg", "shortFile": "设计稿/1080x1920/23-Minji-3D.png", "shortThumb": "设计稿/1080x1920/缩略图/23.jpg"}, {"n": 24, "name": "Minji 像素", "group": "角色造型", "file": "设计稿/24-Minji-像素.png", "thumb": "设计稿/缩略图/24.jpg", "shortFile": "设计稿/1080x1920/24-Minji-像素.png", "shortThumb": "设计稿/1080x1920/缩略图/24.jpg"}, {"n": 25, "name": "Hanni 3D", "group": "角色造型", "file": "设计稿/25-Hanni-3D.png", "thumb": "设计稿/缩略图/25.jpg", "shortFile": "设计稿/1080x1920/25-Hanni-3D.png", "shortThumb": "设计稿/1080x1920/缩略图/25.jpg"}, {"n": 26, "name": "Hanni 像素", "group": "角色造型", "file": "设计稿/26-Hanni-像素.png", "thumb": "设计稿/缩略图/26.jpg", "shortFile": "设计稿/1080x1920/26-Hanni-像素.png", "shortThumb": "设计稿/1080x1920/缩略图/26.jpg"}, {"n": 27, "name": "Danielle 3D", "group": "角色造型", "file": "设计稿/27-Danielle-3D.png", "thumb": "设计稿/缩略图/27.jpg", "shortFile": "设计稿/1080x1920/27-Danielle-3D.png", "shortThumb": "设计稿/1080x1920/缩略图/27.jpg"}, {"n": 28, "name": "Danielle 像素", "group": "角色造型", "file": "设计稿/28-Danielle-像素.png", "thumb": "设计稿/缩略图/28.jpg", "shortFile": "设计稿/1080x1920/28-Danielle-像素.png", "shortThumb": "设计稿/1080x1920/缩略图/28.jpg"}, {"n": 29, "name": "Hyein 3D", "group": "角色造型", "file": "设计稿/29-Hyein-3D.png", "thumb": "设计稿/缩略图/29.jpg", "shortFile": "设计稿/1080x1920/29-Hyein-3D.png", "shortThumb": "设计稿/1080x1920/缩略图/29.jpg"}, {"n": 30, "name": "Hyein 像素", "group": "角色造型", "file": "设计稿/30-Hyein-像素.png", "thumb": "设计稿/缩略图/30.jpg", "shortFile": "设计稿/1080x1920/30-Hyein-像素.png", "shortThumb": "设计稿/1080x1920/缩略图/30.jpg"}, {"n": 31, "name": "角色试摆", "group": "选曲与角色", "file": "设计稿/31-角色试摆.png", "thumb": "设计稿/缩略图/31.jpg", "shortFile": "设计稿/1080x1920/31-角色试摆.png", "shortThumb": "设计稿/1080x1920/缩略图/31.jpg"}, {"n": 32, "name": "选择舞台", "group": "选曲与角色", "file": "设计稿/32-选择舞台.png", "thumb": "设计稿/缩略图/32.jpg", "shortFile": "设计稿/1080x1920/32-选择舞台.png", "shortThumb": "设计稿/1080x1920/缩略图/32.jpg"}, {"n": 33, "name": "樱花花园", "group": "舞台", "file": "设计稿/33-樱花花园.png", "thumb": "设计稿/缩略图/33.jpg", "shortFile": "设计稿/1080x1920/33-樱花花园.png", "shortThumb": "设计稿/1080x1920/缩略图/33.jpg"}, {"n": 34, "name": "星环轨道", "group": "舞台", "file": "设计稿/34-星环轨道.png", "thumb": "设计稿/缩略图/34.jpg", "shortFile": "设计稿/1080x1920/34-星环轨道.png", "shortThumb": "设计稿/1080x1920/缩略图/34.jpg"}, {"n": 35, "name": "水母幻海", "group": "舞台", "file": "设计稿/35-水母幻海.png", "thumb": "设计稿/缩略图/35.jpg", "shortFile": "设计稿/1080x1920/35-水母幻海.png", "shortThumb": "设计稿/1080x1920/缩略图/35.jpg"}, {"n": 36, "name": "落日天台", "group": "舞台", "file": "设计稿/36-落日天台.png", "thumb": "设计稿/缩略图/36.jpg", "shortFile": "设计稿/1080x1920/36-落日天台.png", "shortThumb": "设计稿/1080x1920/缩略图/36.jpg"}];
+    const $=s=>document.querySelector(s),grid=$('.grid'),nav=$('nav'),dialog=$('dialog');
+    const board=new URLSearchParams(location.search).get('board');
+    const headings={mobile:['角色试摆　·　六大舞台　·　触感与结算','MOBILE EDITION'],core:['邦尼子　·　主要界面','RHYTHM GAME'],all:['36 张界面原图　·　1170 × 2532','UI COLLECTION'],cast:['角色图鉴　·　邦尼子与五位成员','BUNNY CREW']};
+    const padded=n=>String(n).padStart(2,'0');
+    let list=pages,index=0;
+    const short=()=>document.body.classList.contains('short');
+    function render(items){
+      list=items;
+      grid.replaceChildren(...items.map((item,i)=>{
+        const tile=document.createElement('button');
+        tile.className='tile';tile.type='button';tile.ariaLabel='查看 '+item.name;
+        const badge=board==='all'||!board?item.n:i+1;
+        tile.innerHTML=`<img src="${short()?item.shortThumb:item.thumb}" alt="${item.name}" width="${short()?360:390}" height="${short()?640:844}" style="height:auto"><span class="tag"><b>${padded(badge)}</b>${item.name}</span>`;
+        tile.onclick=()=>openPanel(i);
+        return tile;
+      }));
+    }
+    function openPanel(n){
+      index=(n+list.length)%list.length;
+      const item=list[index];
+      $('#heading').textContent=`${padded(item.n)}　${item.name}`;
+      const file=short()?item.shortFile:item.file;
+      $('#view').alt=item.name;$('#view').src=file;
+      $('#download').href=file;
+      if(!dialog.open)dialog.showModal();
+    }
+    if(Object.hasOwn(headings,board)){
+      document.body.className='board '+board;
+      $('#description').textContent=headings[board][0];
+      $('.ribbon b').textContent=headings[board][1];
+      if(board==='cast')$('.ribbon').innerHTML='<i class="gem"></i><b>BUNNY CREW</b><img src="../assets/roles/hop-side.png" alt="">';
+      const ids=board==='mobile'?[1,31,32,15,7,13,9,10,33,34,35,36]:board==='core'?[1,2,4,9,10]:board==='cast'?[19,21,23,25,27,29,20,22,24,26,28,30]:null;
+      render(ids?ids.map(n=>pages[n-1]):pages);
+    }else{
+      const groups=['全部',...new Set(pages.map(x=>x.group))];
+      for(const name of groups){
+        const set=name==='全部'?pages:pages.filter(item=>item.group===name);
+        const button=document.createElement('button');button.type='button';
+        button.innerHTML=`${name}<span>${set.length}</span>`;button.setAttribute('aria-pressed',name==='全部');
+        button.onclick=()=>{
+          for(const b of nav.querySelectorAll('button'))b.setAttribute('aria-pressed',b===button);
+          render(set);scrollTo({top:0});button.scrollIntoView({inline:'nearest',block:'nearest'});
+        };
+        nav.append(button);
+      }
+      const all=document.createElement('a');all.href='预览/全部界面一览.png';all.target='_blank';
+      all.innerHTML='<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>整套长图';
+      const cut=document.createElement('a');cut.href='切图/控件一览.html';cut.target='_blank';cut.rel='noopener';
+      cut.innerHTML='<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M2 6 12 2l10 4-10 5ZM2 11l10 5 10-5M2 16l10 5 10-5"/></svg>透明控件';
+      const guide=document.createElement('a');
+      guide.href='预览/手机体验预览.png';guide.target='_blank';guide.rel='noopener';
+      guide.innerHTML='<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 2 22 7.5V17L12 22.5 2 17V7.5zM2 7.5 12 13l10-5.5M12 13v9"/></svg>手机预览';
+      const video=document.createElement('a');
+      video.href='演示/手机动效演示.mp4';video.target='_blank';video.rel='noopener';
+      video.innerHTML='<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z" fill="currentColor"/></svg>动效演示';
+      guide.style.marginLeft=cut.style.marginLeft=all.style.marginLeft='0';nav.append(video,guide,cut,all);
+      $('#size').onchange=()=>{
+        document.body.classList.toggle('short',$('#size').value==='short');
+        render(list);
+      };
+      $('#size').onchange();
+      addEventListener('scroll',()=>nav.classList.toggle('stuck',nav.getBoundingClientRect().top<=1),{passive:true});
+    }
+    $('#prev').onclick=()=>openPanel(index-1);
+    $('#next').onclick=()=>openPanel(index+1);
+    $('#close').onclick=()=>dialog.close();
+    dialog.addEventListener('click',e=>{if(e.target.matches('.viewer,dialog'))dialog.close()});
+    dialog.addEventListener('keydown',e=>{
+      if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+        e.preventDefault();openPanel(index+(e.key==='ArrowRight'?1:-1));
+      }
+    });
+    let start;
+    $('#view').onpointerdown=e=>{start=e.clientX;e.target.setPointerCapture(e.pointerId)};
+    $('#view').onpointerup=e=>{
+      if(start!=null&&Math.abs(e.clientX-start)>40)openPanel(index+(e.clientX<start?1:-1));
+      start=null;
+    };
+    $('#view').onpointercancel=()=>{start=null};
+  </script>
+</body>
+</html>

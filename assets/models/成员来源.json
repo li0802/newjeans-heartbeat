@@ -1,0 +1,72 @@
+[
+  {
+    "character": "Haerin",
+    "source": "01_橙发猫耳.blend",
+    "sourceSHA256": "0c15bfcb6a067dd466cc9c6baab7b2104083949dfd467e9076dbc7f0e7c18c6a",
+    "blender": "5.3.1",
+    "bones": 28,
+    "meshes": 10,
+    "seconds": 8,
+    "framesPerSecond": 30,
+    "triangles": 115868,
+    "morphTargets": 16,
+    "glb": "Haerin.glb",
+    "glbSHA256": "9c711c0ffd7b3086bf20a2ebcb189490af5218bbc3b690020c624b684fa96182"
+  },
+  {
+    "character": "Minji",
+    "source": "02_蓝帽少女.blend",
+    "sourceSHA256": "b371d093cdc09598f5c1cc7602d305a4e26fc43037585060da75e519924aeac9",
+    "blender": "5.3.1",
+    "bones": 26,
+    "meshes": 13,
+    "seconds": 8,
+    "framesPerSecond": 30,
+    "triangles": 114192,
+    "morphTargets": 15,
+    "glb": "Minji.glb",
+    "glbSHA256": "8297f817c7a32726fe75f5e9a061b1ae10a930acbd529c64ed770e4b28f1c03b"
+  },
+  {
+    "character": "Hanni",
+    "source": "03_粉蝶双马尾.blend",
+    "sourceSHA256": "93c8abdd6be55badf233a483af1f755b6185c4c40fdbab4eb1351a29e720a5aa",
+    "blender": "5.3.1",
+    "bones": 26,
+    "meshes": 11,
+    "seconds": 8,
+    "framesPerSecond": 30,
+    "triangles": 100348,
+    "morphTargets": 14,
+    "glb": "Hanni.glb",
+    "glbSHA256": "778f398968d7ab65c758f917b3edcefbd4d63172eaa72904b97da15f862e4fb5"
+  },
+  {
+    "character": "Danielle",
+    "source": "04_蜜蜂双丸子.blend",
+    "sourceSHA256": "1e99f1d42df6f3e540000242c5411d366636da1c7cef8b00011f5005723d2936",
+    "blender": "5.3.1",
+    "bones": 22,
+    "meshes": 10,
+    "seconds": 8,
+    "framesPerSecond": 30,
+    "triangles": 81880,
+    "morphTargets": 14,
+    "glb": "Danielle.glb",
+    "glbSHA256": "8b71d687d357383902f969ae35ab1951ed530c5cd5b76f448dd5fd626cc72fe0"
+  },
+  {
+    "character": "Hyein",
+    "source": "05_紫裙高马尾.blend",
+    "sourceSHA256": "ed9374549962df27df69c33b4c70aaf36864edc225688e42b7acf3d2459965fd",
+    "blender": "5.3.1",
+    "bones": 24,
+    "meshes": 11,
+    "seconds": 8,
+    "framesPerSecond": 30,
+    "triangles": 92304,
+    "morphTargets": 14,
+    "glb": "Hyein.glb",
+    "glbSHA256": "d2e33661041306f0e196b3e594354524dfdf913e055346954688bec25107e99f"
+  }
+]

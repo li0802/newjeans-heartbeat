@@ -1,0 +1,12 @@
+{
+  "name": "NewJeans · 心跳节拍",
+  "short_name": "心跳节拍",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#8bc9ff",
+  "theme_color": "#66b7ff",
+  "icons": [{"src": "assets/roles/hop-icon.png", "type": "image/png", "sizes": "270x270"}]
+}
